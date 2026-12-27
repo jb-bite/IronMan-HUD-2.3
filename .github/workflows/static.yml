@@ -29,13 +29,13 @@ jobs:
       - name: Build if Vite/React
         run: |
           if [ -f "package.json" ]; then
-            npm install
+            npm install --legacy-peer-deps
             npx vite build --base=./ || npm run build
           fi
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ hashFiles('dist/index.html') != '' && 'dist' || '.' }}
       - name: Deploy to GitHub Pages
