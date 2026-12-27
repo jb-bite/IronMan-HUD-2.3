@@ -1,0 +1,6 @@
+{
+  "name": "Mark LXXXV AR HUD",
+  "description": "Mobile-first augmented reality visor HUD with live camera optics, crosshair target scanning, and J.A.R.V.I.S. voice assistance.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
